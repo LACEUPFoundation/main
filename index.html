@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>LACE UP Foundation | Youth Development Through Sport, Creativity &amp; Technology</title>
-<meta name="description" content="LACE UP Foundation is a 501(c)(3) youth development organization operating in Atlanta, New York, Los Angeles, and Berlin. Participation is free." />
+<meta name="description" content="LACE UP Foundation is a 501(c)(3) youth development organization headquartered in metro Atlanta, with annual programming in New York, Los Angeles, and Berlin. Participation is free." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,75..125,400..900;1,75..125,400..900&family=Public+Sans:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
@@ -26,6 +26,7 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
+  [id]{scroll-margin-top:72px}
   body{font-family:var(--body);background:var(--paper);color:var(--body-grey);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;font-weight:350}
   .wrap{max-width:1240px;margin:0 auto;padding:0 40px}
   @media(max-width:700px){.wrap{padding:0 24px}}
@@ -149,6 +150,43 @@
     .cohort dl>div{grid-template-columns:1fr;gap:4px}
   }
 
+  /* ---------- her lane ---------- */
+  .herlane{background:#FBEFF3}
+  .herlane .kicker{color:#B0204F}
+  .herlane .kicker-y::before{background:#B0204F}
+  .herlane-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+  .status-her{background:#B0204F;color:#fff}
+  .herlane-lead{font-family:var(--display);font-variation-settings:'wdth' 95;font-weight:700;font-size:clamp(1.5rem,2.4vw,1.95rem);color:var(--ink);margin-bottom:26px;line-height:1.18;letter-spacing:-.025em}
+  .herlane p{color:var(--body-grey);margin-bottom:18px;font-weight:300}
+  .herlane dl{border-top:1px solid rgba(176,32,79,.22);margin:8px 0 34px}
+  .herlane dl>div{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid rgba(176,32,79,.22)}
+  .herlane dt{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--plum);font-weight:600;padding-top:3px}
+  .herlane dd{color:var(--ink);font-size:.95rem;font-weight:400;line-height:1.65}
+  .btn-berry{background:#B0204F;color:#fff}
+  .btn-berry:hover{background:#8E1840}
+  .herlane-note{font-size:.86rem !important;color:var(--taupe) !important;margin-top:18px}
+  @media(max-width:900px){
+    .herlane-grid{grid-template-columns:1fr;gap:40px}
+    .herlane dl>div{grid-template-columns:1fr;gap:4px}
+  }
+
+  /* ---------- safety ---------- */
+  .safety-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:start}
+  .alert{border-left:4px solid #B3261E;background:#FFF5F4;padding:24px 28px;margin-bottom:40px}
+  .alert strong{display:block;font-family:var(--display);font-size:1.12rem;color:var(--ink);margin-bottom:8px;letter-spacing:-.01em}
+  .alert p{color:var(--ink);font-weight:400;font-size:.98rem;line-height:1.7}
+  .alert a{color:var(--ink);font-weight:600}
+  .steps{list-style:none;counter-reset:step;border-top:1px solid var(--line)}
+  .steps>li{counter-increment:step;display:grid;grid-template-columns:48px 1fr;gap:16px;padding:26px 0;border-bottom:1px solid var(--line)}
+  .steps>li::before{content:counter(step,decimal-leading-zero);font-family:var(--display);font-weight:700;font-size:1.2rem;color:var(--navy);line-height:1.5}
+  .steps h3{font-size:1.12rem;letter-spacing:-.015em;line-height:1.35;margin-bottom:6px}
+  .steps p{font-weight:300;font-size:.98rem}
+  .steps ul{list-style:disc;margin:10px 0 0 18px;font-weight:300;font-size:.95rem}
+  .report-email{display:inline-block;font-family:var(--display);font-weight:700;font-size:clamp(1.15rem,2vw,1.45rem);color:var(--navy);text-decoration:none;border-bottom:2px solid var(--yellow);margin:6px 0 4px;word-break:break-all}
+  .report-email:hover{color:var(--navy-mid)}
+  .safety-aside p{font-weight:300;margin-bottom:18px}
+  @media(max-width:900px){.safety-grid{grid-template-columns:1fr;gap:40px}}
+
   /* ---------- support ---------- */
   .support-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
   @media(max-width:860px){.support-grid{grid-template-columns:1fr;gap:34px}}
@@ -181,9 +219,11 @@
     </a>
     <div class="nav-links">
       <a href="#programs">Programs</a>
+      <a href="#herlane">Her Lane</a>
       <a href="#cohort">LACE UP 25</a>
       <a href="#story">Our Story</a>
       <a href="#work">Impact</a>
+      <a href="#safety">Safety</a>
       <a class="nav-cta" href="#support">Support</a>
     </div>
   </div>
@@ -256,6 +296,7 @@
         <h2>Why I started this</h2>
         <p>In 2016 I took $100 from a college refund check and put it into a tournament weekend. I did not have a plan or a board or a budget. What I had was a conviction that the young people in my community deserved more than what was being handed to them.</p>
         <p>That weekend turned $100 into $4,000, because when you invest in young people, the community shows up. For ten years I funded this myself, alongside donations from family and friends. A founder who will not back her own vision cannot ask anybody else to.</p>
+        <p>I have built my career at Google, Microsoft, and KPMG, and I'm now an MBA '28 candidate at Georgia Tech's Scheller College of Business. I have never let anyone decide where my lane ends. That is the belief I build into LACE UP. Young people are multifaceted and exceptional. No ceiling should define or limit them.</p>
         <p>Youth development has become expensive, and somewhere along the way a lot of people started treating kids like inventory. That is not what we do here.</p>
         <p class="sig">Brooke Thomas<small>Founder &amp; Chief Executive Officer</small></p>
       </div>
@@ -282,6 +323,36 @@
 
 <div class="band-photo"><img src="images/community.jpg" alt="Young people and families at a LACE UP community event"></div>
 
+<section class="sec herlane" id="herlane">
+  <div class="wrap">
+    <div class="herlane-grid">
+      <div>
+        <span class="status status-her">Starting March 2027</span>
+        <span class="kicker kicker-y">For girl athletes</span>
+        <h2>LACE UP: Her Lane</h2>
+        <p class="lede">Parents kept asking when we would create something just for their daughters. So we built it.</p>
+      </div>
+      <div>
+        <p class="herlane-lead">Sports performance training for girls ages 6 to 13, in any sport.</p>
+        <p>Basketball, soccer, flag football, softball, volleyball, track, and more. Her Lane builds the speed, strength, and confidence that carry across every sport she plays. Certified trainers from Forward Fitness and Sports Performance lead every session.</p>
+
+        <dl>
+          <div><dt>Dates</dt><dd>Six Saturdays, March 6 through April 10, 2027</dd></div>
+          <div><dt>Ages</dt><dd>Girls 6 to 13, any sport</dd></div>
+          <div><dt>Location</dt><dd>Metro Atlanta. Site shared in January.</dd></div>
+          <div><dt>Group</dt><dd>15 girls in the first group</dd></div>
+          <div><dt>Cost</dt><dd>Free</dd></div>
+        </dl>
+
+        <div class="cta-row">
+          <a class="btn btn-berry" href="https://forms.gle/CYUmkudWPRqLjtzX6" target="_blank" rel="noopener">Join the interest list</a>
+        </div>
+        <p class="herlane-note">Registration opens in January. Interest form responses help us choose the most central site for families.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="sec cohort" id="cohort">
   <div class="wrap">
     <div class="cohort-grid">
@@ -301,6 +372,54 @@
           <div><dt>Structure</dt><dd>Grouped by age, with programming built for each group</dd></div>
           <div><dt>Cost</dt><dd>None, including equipment and meals</dd></div>
         </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="safety">
+  <div class="wrap">
+    <div class="safety-grid">
+      <div class="safety-aside">
+        <span class="kicker kicker-y">Safety</span>
+        <h2>Report a safety concern or incident</h2>
+        <p class="lede" style="margin-bottom:26px;">Every young person in our programs deserves to be safe. If something happened, or something does not feel right, tell us. Every concern matters, and we want to hear from you.</p>
+        <p>Parents, guardians, participants, coaches, volunteers, partners, and community members can all report.</p>
+        <p>Email us directly:<br><a class="report-email" href="mailto:incidents@laceupfoundation.org?subject=Incident%20Report">incidents@laceupfoundation.org</a></p>
+      </div>
+      <div>
+        <div class="alert" role="note">
+          <strong>If a child is in immediate danger, call 911 first.</strong>
+          <p>To report suspected child abuse or neglect in Georgia, call the DFCS Child Protective Services line at <a href="tel:18554224453">1-855-GACHILD (1-855-422-4453)</a>, available 24 hours a day. For programs outside Georgia, contact local police or child protective services. Then let us know.</p>
+        </div>
+
+        <ol class="steps">
+          <li>
+            <div>
+              <h3>Make sure everyone is safe</h3>
+              <p>Get help for anyone who is hurt. At our sessions, tell the LACE UP staff member on site right away.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Send us a written report</h3>
+              <p>Report as soon as you can, the same day if possible. Include what you know:</p>
+              <ul>
+                <li>What happened, and when and where it happened</li>
+                <li>The program or event</li>
+                <li>Who was involved, and anyone who saw it</li>
+                <li>Any action already taken, such as first aid or a call to 911</li>
+                <li>Your name and the best way to reach you</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>We follow up</h3>
+              <p>We contact you, document the incident, and notify the parent or guardian of any young person involved. Reports are handled privately and shared only with the people who need to act on them.</p>
+            </div>
+          </li>
+        </ol>
       </div>
     </div>
   </div>
@@ -339,14 +458,19 @@
       <div>
         <h4>Explore</h4>
         <a href="#programs">Programs</a>
+        <a href="#herlane">Her Lane</a>
         <a href="#cohort">LACE UP 25</a>
         <a href="#story">Our Story</a>
         <a href="#work">Impact</a>
+        <a href="#safety">Safety</a>
       </div>
       <div>
         <h4>Contact</h4>
         <a href="mailto:youth@laceupfoundation.org">youth@laceupfoundation.org</a>
         <a href="https://givebutter.com/lace-up-foundation-inc" target="_blank" rel="noopener">Donate</a>
+        <h4 style="margin-top:28px;">Report a safety concern</h4>
+        <a href="mailto:incidents@laceupfoundation.org?subject=Incident%20Report">incidents@laceupfoundation.org</a>
+        <a href="#safety">How to report</a>
       </div>
       <div>
         <h4>Follow</h4>
